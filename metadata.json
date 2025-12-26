@@ -1,0 +1,7 @@
+{
+  "name": "SGDATAPOS (Thailand) HR Management",
+  "description": "Professional HR platform for SGDATAPOS (Thailand) featuring attendance tracking, geolocation, and automated work scheduling.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
